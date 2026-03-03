@@ -1,0 +1,79 @@
+# -----------------------------
+# OS / editor junk
+# -----------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# -----------------------------
+# Python cache / packaging
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+site/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+.venv/
+venv/
+env/
+.python-version
+
+# Local install staging used by this project
+.pyneo_site/
+
+# -----------------------------
+# CMake / scikit-build outputs
+# -----------------------------
+_skbuild/
+build/
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
+Testing/
+
+# -----------------------------
+# Fortran / native build artifacts
+# -----------------------------
+*.o
+*.obj
+*.mod
+*.MOD
+*.smod
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+
+# Legacy NEO build output folders
+NEO/Release/
+NEO/Debug/
+
+# -----------------------------
+# f90wrap-generated artifacts
+# -----------------------------
+f90wrap_*.f90
+*f2pywrappers*.f90
+python/neo/neo_f90wrap.py
+python/neo/_neo_f90wrap*.so
+python/neo/_generated/*

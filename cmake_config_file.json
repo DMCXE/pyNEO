@@ -1,0 +1,15 @@
+{
+  "cmake_args": [
+    "-DCMAKE_C_COMPILER=gcc",
+    "-DCMAKE_CXX_COMPILER=g++",
+    "-DCMAKE_Fortran_COMPILER=gfortran",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DCMAKE_Fortran_FLAGS=-O3 -fPIC",
+    "-DBUILD_PYTHON=ON",
+    "-DUSER_INC_DIR=",
+    "-DUSER_LIB_DIR=",
+    "-DCMAKE_INSTALL_RPATH_USE_LINK_PATH=FALSE",
+    "-DCMAKE_BUILD_RPATH=$CONDA_PREFIX/lib",
+    "-DCMAKE_INSTALL_RPATH=$CONDA_PREFIX/lib"
+  ]
+}
